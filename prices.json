@@ -1,26 +1,26 @@
 {
-  "generated": "2026-12-03T11:59:38.866225+00:00",
+  "generated": "2026-12-04T07:48:47.019383+00:00",
   "quotes": {
     "GLDM": {
-      "prevClose": 71.39,
-      "price": 72.43,
-      "quoteUpdated": "2026-12-02T21:00:00+00:00",
+      "prevClose": 72.43,
+      "price": 73.99,
+      "quoteUpdated": "2026-12-03T21:00:00+00:00",
       "source": "Yahoo",
       "sparkline": [
-        72.485,
-        72.4601,
-        72.435,
-        72.43,
-        72.42,
-        72.43
+        74.01,
+        74.01,
+        74.0402,
+        74.0,
+        73.97,
+        73.99
       ],
       "stale": false,
       "yahooSymbol": "GLDM"
     },
     "GOLDBEES": {
-      "prevClose": 102.22,
-      "price": 103.63,
-      "quoteUpdated": "2026-12-03T11:59:38.866198+00:00",
+      "prevClose": 103.63,
+      "price": 102.63,
+      "quoteUpdated": "2026-12-04T07:48:47.019338+00:00",
       "source": "TradingView",
       "sparkline": [
         123.45,
@@ -34,21 +34,21 @@
       "yahooSymbol": "GOLDBEES.NS"
     },
     "SIVR": {
-      "prevClose": 41.01,
-      "price": 42.31,
-      "quoteUpdated": "2026-12-02T21:00:00+00:00",
+      "prevClose": 42.31,
+      "price": 43.67,
+      "quoteUpdated": "2026-12-03T21:00:00+00:00",
       "source": "Yahoo",
       "sparkline": [
-        42.38,
-        42.36,
-        42.34,
-        42.34,
-        42.32,
-        42.31
+        43.7,
+        43.68,
+        43.71,
+        43.685,
+        43.68,
+        43.67
       ],
       "stale": false,
       "yahooSymbol": "SIVR"
     }
   },
-  "updated": "2026-12-03T11:59:38.866222+00:00"
+  "updated": "2026-12-04T07:48:47.019377+00:00"
 }
