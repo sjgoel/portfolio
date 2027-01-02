@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02T01:36:39.118770+00:00",
+  "generated": "2027-01-02T08:29:10.280149+00:00",
   "quotes": {
     "GLDM": {
       "prevClose": 69.59,
@@ -20,7 +20,7 @@
     "GOLDBEES": {
       "prevClose": 101.44,
       "price": 101.67,
-      "quoteUpdated": "2027-01-02T01:36:39.118729+00:00",
+      "quoteUpdated": "2027-01-02T08:29:10.280111+00:00",
       "source": "TradingView",
       "sparkline": [
         123.45,
@@ -50,5 +50,5 @@
       "yahooSymbol": "SIVR"
     }
   },
-  "updated": "2027-01-02T01:36:39.118767+00:00"
+  "updated": "2027-01-02T08:29:10.280146+00:00"
 }
